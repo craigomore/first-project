@@ -73,7 +73,7 @@ Toggle dark mode using the checkbox at the top
 
 Add Advanced difficulty level
 
-Include timer functionality for exercises
+Add more Workouts
 
 Save user workout history
 
