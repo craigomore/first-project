@@ -1,0 +1,202 @@
+{
+  "workouts": [
+    {
+      "id": 1,
+      "name": "Bench Press",
+      "type": "strength",
+      "difficulty": "beginner",
+      "muscleGroup": "chest",
+      "description": "Lie on a flat bench and press barbell upward from chest",
+      "duration": "20 minutes",
+      "sets": 3,
+      "reps": 10
+    },
+    {
+      "id": 2,
+      "name": "Push-Ups",
+      "type": "strength",
+      "difficulty": "beginner",
+      "muscleGroup": "chest",
+      "description": "Standard push-ups focusing on chest activation",
+      "duration": "15 minutes",
+      "sets": 3,
+      "reps": 12
+    },
+    {
+      "id": 3,
+      "name": "Incline Dumbbell Press",
+      "type": "strength",
+      "difficulty": "intermediate",
+      "muscleGroup": "chest",
+      "description": "Dumbbell press on an incline bench for upper chest",
+      "duration": "25 minutes",
+      "sets": 4,
+      "reps": 8
+    },
+    {
+      "id": 4,
+      "name": "Cable Crossovers",
+      "type": "strength",
+      "difficulty": "intermediate",
+      "muscleGroup": "chest",
+      "description": "Cross cable handles in front of chest for peak contraction",
+      "duration": "20 minutes",
+      "sets": 3,
+      "reps": 12
+    },
+    {
+      "id": 5,
+      "name": "Lat Pulldowns",
+      "type": "strength",
+      "difficulty": "beginner",
+      "muscleGroup": "back",
+      "description": "Pull cable bar down to chest while seated",
+      "duration": "20 minutes",
+      "sets": 3,
+      "reps": 10
+    },
+    {
+      "id": 6,
+      "name": "Seated Rows",
+      "type": "strength",
+      "difficulty": "beginner",
+      "muscleGroup": "back",
+      "description": "Row handle toward torso while maintaining posture",
+      "duration": "20 minutes",
+      "sets": 3,
+      "reps": 12
+    },
+    {
+      "id": 7,
+      "name": "Bent-Over Rows",
+      "type": "strength",
+      "difficulty": "intermediate",
+      "muscleGroup": "back",
+      "description": "Bend at waist and row barbell to lower chest",
+      "duration": "25 minutes",
+      "sets": 4,
+      "reps": 8
+    },
+    {
+      "id": 8,
+      "name": "T-Bar Rows",
+      "type": "strength",
+      "difficulty": "intermediate",
+      "muscleGroup": "back",
+      "description": "Row T-bar handle with chest supported on bench",
+      "duration": "25 minutes",
+      "sets": 4,
+      "reps": 10
+    },
+    {
+      "id": 9,
+      "name": "Bodyweight Squats",
+      "type": "strength",
+      "difficulty": "beginner",
+      "muscleGroup": "legs",
+      "description": "Basic squats without weight for form practice",
+      "duration": "15 minutes",
+      "sets": 3,
+      "reps": 15
+    },
+    {
+      "id": 10,
+      "name": "Leg Press",
+      "type": "strength",
+      "difficulty": "beginner",
+      "muscleGroup": "legs",
+      "description": "Press weight with legs while seated on machine",
+      "duration": "20 minutes",
+      "sets": 3,
+      "reps": 12
+    },
+    {
+      "id": 11,
+      "name": "Barbell Squats",
+      "type": "strength",
+      "difficulty": "intermediate",
+      "muscleGroup": "legs",
+      "description": "Squats with barbell across upper back",
+      "duration": "25 minutes",
+      "sets": 4,
+      "reps": 8
+    },
+    {
+      "id": 12,
+      "name": "Lunges",
+      "type": "strength",
+      "difficulty": "intermediate",
+      "muscleGroup": "legs",
+      "description": "Alternating forward lunges with dumbbells",
+      "duration": "20 minutes",
+      "sets": 3,
+      "reps": 10
+    },
+    {
+      "id": 13,
+      "name": "Dumbbell Curls",
+      "type": "strength",
+      "difficulty": "beginner",
+      "muscleGroup": "arms",
+      "description": "Basic bicep curls with dumbbells",
+      "duration": "15 minutes",
+      "sets": 3,
+      "reps": 12
+    },
+    {
+      "id": 14,
+      "name": "Tricep Pushdowns",
+      "type": "strength",
+      "difficulty": "beginner",
+      "muscleGroup": "arms",
+      "description": "Push cable bar down for tricep activation",
+      "duration": "15 minutes",
+      "sets": 3,
+      "reps": 12
+    },
+    {
+      "id": 15,
+      "name": "Hammer Curls",
+      "type": "strength",
+      "difficulty": "intermediate",
+      "muscleGroup": "arms",
+      "description": "Neutral grip curls targeting brachialis muscle",
+      "duration": "20 minutes",
+      "sets": 3,
+      "reps": 10
+    },
+    {
+      "id": 16,
+      "name": "Skull Crushers",
+      "type": "strength",
+      "difficulty": "intermediate",
+      "muscleGroup": "arms",
+      "description": "Lying tricep extensions with EZ bar",
+      "duration": "20 minutes",
+      "sets": 3,
+      "reps": 10
+    },
+    {
+      "id": 17,
+      "name": "Crunches",
+      "type": "strength",
+      "difficulty": "beginner",
+      "muscleGroup": "core",
+      "description": "Basic crunches for abdominal activation",
+      "duration": "10 minutes",
+      "sets": 3,
+      "reps": 15
+    },
+    {
+      "id": 18,
+      "name": "Plank",
+      "type": "strength",
+      "difficulty": "beginner",
+      "muscleGroup": "core",
+      "description": "Hold plank position for core stability",
+      "duration": "10 minutes",
+      "sets": 3,
+      "reps": "30 sec"
+    }
+  ]
+}

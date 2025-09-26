@@ -1,0 +1,305 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    color: #333;
+    background-color: #f4f4f4;
+    padding: 20px;
+    transition: background-color 0.3s, color 0.3s; /* For dark mode */
+}
+
+body.dark-mode {
+    background-color: #1a1a1a; /* Darker base for better contrast */
+    color: #f4f4f4; /* Light text globally */
+}
+
+body.dark-mode .container {
+    background-color: #2a2a2a; /* Dark container */
+    border-color: #555; /* Lighter border for visibility */
+    color: #f4f4f4;
+}
+
+body.dark-mode header {
+    border-bottom-color: #555;
+}
+
+body.dark-mode header h1,
+body.dark-mode header p,
+body.dark-mode .option-section h2,
+body.dark-mode .results h2,
+body.dark-mode .workout-item h3 {
+    color: #f4f4f4; /* Ensure all headings are light */
+}
+
+body.dark-mode .option-section,
+body.dark-mode .results {
+    background-color: #333; /* Slightly lighter than container for sections */
+    border-color: #555;
+    color: #f4f4f4;
+}
+
+body.dark-mode .workout-item {
+    background-color: #3a3a3a; /* Lighter than sections for items */
+    border-color: #555;
+    color: #f4f4f4;
+    border-left-color: #4da6ff; /* Lighter blue accent for visibility */
+}
+
+body.dark-mode .workout-item strong {
+    color: #ddd; /* Lighter gray for labels */
+}
+
+body.dark-mode .selected-option {
+    background-color: #007bff; /* Keep blue but ensure white text */
+    color: #f4f4f4;
+}
+
+body.dark-mode .no-results {
+    color: #f4f4f4; /* For search fallback message */
+}
+
+.container {
+    max-width: 800px;
+    margin: 0 auto;
+    background-color: white;
+    padding: 20px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+}
+
+header {
+    text-align: center;
+    margin-bottom: 20px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #ccc;
+    transition: border-color 0.3s;
+}
+
+header h1 {
+    color: #333;
+    margin-bottom: 5px;
+    font-size: 2rem;
+}
+
+header p {
+    color: #666;
+    font-size: 1rem;
+    margin-bottom: 10px;
+}
+
+.toggle-label {
+    display: inline-block;
+    margin-top: 10px;
+    font-size: 1rem;
+    color: inherit; /* Inherit from body */
+}
+
+.toggle-label input {
+    margin-right: 5px;
+    accent-color: #007bff; /* Blue checkbox in light mode */
+}
+
+body.dark-mode .toggle-label input {
+    accent-color: #4da6ff; /* Lighter blue in dark mode */
+}
+
+.options-container {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.option-section {
+    background-color: #f9f9f9;
+    padding: 15px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    transition: background-color 0.3s, border-color 0.3s;
+}
+
+.option-section h2 {
+    color: #333;
+    margin-bottom: 10px;
+    font-size: 1.2rem;
+}
+
+.option-buttons {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.option-btn {
+    padding: 10px 15px;
+    background-color: #e0e0e0;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 0.9rem;
+    color: #333;
+    transition: all 0.3s;
+}
+
+.option-btn:hover {
+    background-color: #d0d0d0;
+}
+
+.option-btn.selected {
+    background-color: #007bff;
+    color: white;
+    border-color: #007bff;
+}
+
+body.dark-mode .option-btn {
+    background-color: #444; /* Darker button base */
+    border-color: #666;
+    color: #f4f4f4;
+}
+
+body.dark-mode .option-btn:hover {
+    background-color: #555; /* Lighter hover for contrast */
+}
+
+body.dark-mode .option-btn.selected {
+    background-color: #007bff;
+    color: white;
+    border-color: #4da6ff;
+}
+
+.generate-btn {
+    display: block;
+    width: 100%;
+    padding: 12px;
+    background-color: #28a745;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 1.1rem;
+    cursor: pointer;
+    margin: 20px 0;
+    transition: background-color 0.3s;
+}
+
+.generate-btn:hover {
+    background-color: #218838;
+}
+
+body.dark-mode .generate-btn {
+    background-color: #1e7e34; /* Darker green for dark mode */
+}
+
+body.dark-mode .generate-btn:hover {
+    background-color: #155724; /* Even darker hover */
+}
+
+.results {
+    margin-top: 20px;
+    padding: 20px;
+    background-color: #f9f9f9;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    transition: background-color 0.3s, border-color 0.3s;
+}
+
+.results.hidden {
+    display: none;
+}
+
+.results h2 {
+    color: #333;
+    margin-bottom: 15px;
+    text-align: center;
+    font-size: 1.5rem;
+}
+
+.search-input {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-size: 1rem;
+    background-color: white;
+    color: #333;
+    transition: all 0.3s;
+}
+
+.search-input::placeholder {
+    color: #999;
+}
+
+body.dark-mode .search-input {
+    background-color: #444;
+    border-color: #555;
+    color: #f4f4f4;
+}
+
+body.dark-mode .search-input::placeholder {
+    color: #888;
+}
+
+.workout-item {
+    background-color: white;
+    padding: 15px;
+    margin-bottom: 15px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    border-left: 4px solid #007bff;
+    display: block; /* Hidden by default in search filter */
+    transition: all 0.3s;
+}
+
+.workout-item.hidden {
+    display: none;
+}
+
+.workout-item h3 {
+    color: #333;
+    margin-bottom: 10px;
+    font-size: 1.2rem;
+}
+
+.workout-item p {
+    margin-bottom: 5px;
+    color: inherit; /* Inherit from body */
+}
+
+.workout-item strong {
+    color: #666;
+    display: inline-block;
+    width: 100px;
+}
+
+.no-results {
+    text-align: center;
+    padding: 10px;
+    font-style: italic;
+    color: #666;
+}
+
+.selected-options {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 20px;
+    flex-wrap: wrap;
+}
+
+.selected-option {
+    background-color: #007bff;
+    color: white;
+    padding: 8px 15px;
+    border-radius: 15px;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+
+body.dark-mode .selected-option {
+    background-color: #0056b3; /* Slightly darker blue for dark mode */
+}
